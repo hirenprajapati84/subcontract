@@ -1,0 +1,15 @@
+CLEANING SUBCONTRACTS — V17 VIBRANT CLEANING THEME
+
+This release updates the visual colour system site-wide while retaining the existing page structure, navigation, copy, images, forms, SEO files and Web3Forms integration from V16.
+
+Brand palette:
+- Deep ocean: #073B4C
+- Teal: #00A7A0
+- Teal hover: #087F83
+- Citrus accent: #FFD166
+- Fresh pale aqua: #F0FAFB
+- Main text: #173B46
+
+The shared stylesheet is updated so the new theme applies consistently across all 41 HTML pages, including nested service and resource pages. Browser theme-colour metadata is also updated.
+
+Deployment: replace the existing website files with the contents of this ZIP in the repository publishing root. Preserve the existing Web3Forms keys/configuration. Test both forms after deployment.
