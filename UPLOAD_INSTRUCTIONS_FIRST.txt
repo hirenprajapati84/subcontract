@@ -1,0 +1,11 @@
+CLEANING SUBCONTRACTS — V12 GITHUB PAGES DEPLOYMENT
+
+IMPORTANT: This ZIP is intentionally ROOT-LEVEL. Open the ZIP and upload its CONTENTS to the ROOT of the existing GitHub repository (the same level where index.html currently lives). Do NOT upload the enclosing ZIP and do NOT create a Cleaning_Subcontracts_Final_V12 subfolder inside the repository.
+
+1. In GitHub, open the subcontract repository.
+2. Replace the old website files/folders with the CONTENTS of this package. Keep index.html at repository root.
+3. Ensure assets/styles.css and assets/site.js are inside the root-level assets folder.
+4. Commit the changes to the branch configured for GitHub Pages (usually main).
+5. Wait for the Pages deployment to complete, then hard-refresh the page (Ctrl+F5).
+
+This package contains 41 HTML pages and shared assets. The registration form still requires a configured form backend before submissions can be received.

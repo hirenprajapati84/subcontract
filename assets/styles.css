@@ -15,3 +15,28 @@
 
 /* Decorative ring removal: keep the hero photography clean across every page and breakpoint. */
 .hero::before,.hero::after,.hero-inner::before,.hero-inner::after,.hero-visual::before,.hero-visual::after,.hero-image::before,.hero-image::after,.hero-ring,.hero-circle,.decorative-ring,.decorative-circle,.circle-outline,.ring-outline,[class*="hero-ring"],[class*="hero-circle"],[class*="decorative-ring"],[class*="decorative-circle"]{content:none!important;display:none!important;border:0!important;outline:0!important;box-shadow:none!important;background-image:none!important}
+
+
+/* V12 responsive hardening: prevent header and page-width overflow. */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+.container{min-width:0}
+.nav{width:100%;min-width:0}
+.brand{min-width:0;max-width:100%}
+.navlinks{min-width:0}
+.hero,.hero .container,.hero-inner{min-width:0;max-width:100%}
+.hero h1,.hero p{overflow-wrap:anywhere}
+img,video,iframe{max-width:100%}
+/* Remove decorative ring/circle artwork wherever it has been added to a hero. */
+.hero [class*="ring"],.hero [class*="circle"],.hero [id*="ring"],.hero [id*="circle"],.hero svg[aria-hidden="true"]{display:none!important;visibility:hidden!important}
+@media(max-width:600px){
+  .nav{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand toggle";align-items:center;gap:8px;padding-block:10px}
+  .nav>.brand{grid-area:brand;white-space:normal;overflow-wrap:anywhere}
+  .nav>.menu-toggle{grid-area:toggle;display:block}
+  .nav>.btn{display:none!important}
+  .navlinks{top:100%;left:0;right:0;width:100%}
+  .hero{min-height:unset;padding:64px 0}
+  .hero-inner{width:100%}
+  .hero h1{font-size:clamp(36px,9vw,50px);letter-spacing:-1.2px}
+  .actions .btn{width:100%}
+}
+@media(min-width:601px) and (max-width:1180px){.nav>.btn{font-size:12px;padding:10px 13px;white-space:nowrap}}
