@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cleaningsubcontracts.com.au/sitemap.xml
