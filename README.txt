@@ -30,3 +30,6 @@ The package is structured to support discoverability, but no website can guarant
 
 ## Local preview
 Open `index.html` in a browser, or run a local static server from this folder.
+
+V4 CONSISTENT BRAND THEME
+The palette is standardised across all pages: deep aubergine (#241a35), plum (#39264e), electric lime (#b8ef55), violet (#7357e8), soft lavender (#f0eafa), and warm off-white (#fffdfb). Legacy teal/green theme colours have been replaced and a shared final style layer has been added to every HTML page.
