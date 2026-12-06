@@ -1,0 +1,9 @@
+V14 HEADER FIX
+- Header now uses one fixed row on desktop: logo | navigation | registration CTA.
+- Active tab styling no longer changes link dimensions or shifts other header elements.
+- Tablet navigation collapses to a dropdown before the row becomes crowded.
+- Mobile keeps the logo and menu toggle aligned; registration CTA remains available via the mobile CTA bar.
+- The same shared stylesheet is used by root and nested pages.
+
+PUBLISH
+Replace the repository contents with the contents of this ZIP (not the enclosing folder), commit to the GitHub Pages publishing branch, then hard-refresh with Ctrl+F5.

@@ -80,3 +80,173 @@ img,video,iframe{max-width:100%}
  .mobilecta{display:block;}
 }
 @media(min-width:1181px){.header .nav>.navlinks{position:static;}}
+
+
+/* V14 HEADER NORMALISATION
+   One fixed row on desktop; one fixed compact row with a dropdown on tablet/mobile.
+   The same geometry is used on every page so active-tab styles cannot move the logo,
+   navigation or registration action. */
+.header { width:100%; }
+.header .nav {
+  display:grid !important;
+  grid-template-columns:max-content minmax(0,1fr) max-content !important;
+  grid-template-areas:"brand links action" !important;
+  align-items:center !important;
+  column-gap:clamp(12px,1.5vw,24px) !important;
+  row-gap:0 !important;
+  min-height:82px !important;
+  padding-top:0 !important;
+  padding-bottom:0 !important;
+}
+.header .nav > .brand {
+  grid-area:brand !important;
+  justify-self:start !important;
+  display:flex !important;
+  flex-wrap:nowrap !important;
+  white-space:nowrap !important;
+  width:max-content !important;
+  max-width:none !important;
+  min-width:max-content !important;
+  line-height:1.05 !important;
+  font-size:20px !important;
+  gap:10px !important;
+}
+.header .nav > .brand .brand-mark {
+  width:43px !important;
+  height:43px !important;
+  flex:0 0 43px !important;
+}
+.header .nav > .brand small {
+  white-space:nowrap !important;
+  line-height:1 !important;
+}
+.header .nav > .navlinks {
+  grid-area:links !important;
+  position:static !important;
+  display:flex !important;
+  flex-wrap:nowrap !important;
+  justify-content:center !important;
+  align-items:center !important;
+  gap:clamp(1px,.35vw,6px) !important;
+  width:auto !important;
+  min-width:0 !important;
+  max-width:100% !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  overflow:visible !important;
+}
+.header .nav > .navlinks a {
+  flex:0 0 auto !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  white-space:nowrap !important;
+  padding:9px 7px !important;
+  margin:0 !important;
+  font-size:12px !important;
+  line-height:1.2 !important;
+  font-weight:750 !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+.header .nav > .navlinks a.active {
+  color:var(--violet-dark) !important;
+  background:#f0eafa !important;
+  box-shadow:inset 0 -2px 0 var(--violet) !important;
+}
+.header .nav > .btn {
+  grid-area:action !important;
+  justify-self:end !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  white-space:nowrap !important;
+  width:auto !important;
+  min-width:max-content !important;
+  min-height:44px !important;
+  margin:0 !important;
+  padding:11px 16px !important;
+  font-size:13px !important;
+  line-height:1.2 !important;
+  transform:none !important;
+}
+.header .nav > .menu-toggle { display:none !important; }
+
+/* Switch before the desktop navigation becomes crowded. */
+@media (max-width:1279px) {
+  .header .nav {
+    grid-template-columns:minmax(0,1fr) max-content max-content !important;
+    grid-template-areas:"brand action toggle" !important;
+    column-gap:12px !important;
+    min-height:76px !important;
+  }
+  .header .nav > .navlinks {
+    display:none !important;
+    position:absolute !important;
+    top:100% !important;
+    left:0 !important;
+    right:0 !important;
+    z-index:120 !important;
+    width:100% !important;
+    max-height:calc(100vh - 90px) !important;
+    overflow:auto !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    justify-content:flex-start !important;
+    gap:3px !important;
+    padding:12px !important;
+    border:1px solid var(--line) !important;
+    border-radius:0 0 16px 16px !important;
+    background:#fff !important;
+    box-shadow:0 18px 38px rgba(36,26,53,.15) !important;
+  }
+  .header .nav > .navlinks.open { display:flex !important; }
+  .header .nav > .navlinks a {
+    display:flex !important;
+    justify-content:flex-start !important;
+    width:100% !important;
+    padding:12px 14px !important;
+    font-size:14px !important;
+  }
+  .header .nav > .menu-toggle {
+    grid-area:toggle !important;
+    display:block !important;
+    justify-self:end !important;
+    width:44px !important;
+    height:44px !important;
+    padding:7px !important;
+    margin:0 !important;
+    line-height:1 !important;
+  }
+}
+@media (max-width:620px) {
+  .header .nav {
+    grid-template-columns:minmax(0,1fr) max-content !important;
+    grid-template-areas:"brand toggle" !important;
+    min-height:70px !important;
+    column-gap:8px !important;
+  }
+  .header .nav > .brand {
+    font-size:16px !important;
+    gap:8px !important;
+    min-width:0 !important;
+    max-width:100% !important;
+  }
+  .header .nav > .brand .brand-mark {
+    width:38px !important;
+    height:38px !important;
+    flex-basis:38px !important;
+  }
+  .header .nav > .brand small {
+    font-size:7px !important;
+    letter-spacing:1.1px !important;
+  }
+  .header .nav > .btn { display:none !important; }
+  .header .nav > .menu-toggle {
+    width:42px !important;
+    height:42px !important;
+    font-size:26px !important;
+  }
+}
