@@ -5,3 +5,6 @@ Cleaning subcontractor registration and potential commercial cleaning opportunit
 Service area: selected locations in the Southern Highlands, Illawarra, Shoalhaven, Southern Tablelands and Greater Sydney, subject to the 120 km radius from Mittagong.
 
 Main pages: /, /services.html, /opportunities.html, /how-it-works.html, /requirements.html, /locations.html, /register.html, /faqs.html, /contact.html.
+
+Services: https://cleaningsubcontracts.com.au/services.html
+Industries: https://cleaningsubcontracts.com.au/industries.html
