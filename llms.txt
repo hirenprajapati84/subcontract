@@ -1,2 +1,24 @@
-Cleaning Subcontracts Cleaning subcontractor registration and potential commercial cleaning opportunities within a service areaof Mittagong, New South Wales, Australia. Service area: selected locations in the Southern Highlands, Illawarra, Shoalhaven, Southern Tablelands and Greater Sydney, subject to the service area. Main pages: /, /services.html, /opportunities.html, /how-it-works.html, /requirements.html, /locations.html, /register.html, /faqs.html, /contact.html. Services: https://cleaningsubcontracts.com.au/services.html
-Industries: https://cleaningsubcontracts.com.au/industries.html
+# Cleaning Subcontracts
+
+Cleaning Subcontracts is an Australian commercial cleaning subcontractor registration network. Independent cleaning contractors and cleaning businesses can submit an expression of interest describing their services, experience, operating locations, team capacity, availability and compliance readiness.
+
+## Important service availability information
+Locations listed on this website are areas of interest only. Actual coverage, client demand, site suitability and availability must be confirmed individually. Registration does not guarantee work, a contract, an engagement or income.
+
+## Main pages
+- Homepage: https://cleaningsubcontracts.com.au/
+- Services: https://cleaningsubcontracts.com.au/services.html
+- Industries: https://cleaningsubcontracts.com.au/industries.html
+- Opportunities: https://cleaningsubcontracts.com.au/opportunities.html
+- How it works: https://cleaningsubcontracts.com.au/how-it-works.html
+- Requirements: https://cleaningsubcontracts.com.au/requirements.html
+- Locations: https://cleaningsubcontracts.com.au/locations.html
+- Registration: https://cleaningsubcontracts.com.au/register.html
+- FAQs: https://cleaningsubcontracts.com.au/faqs.html
+- Contact: https://cleaningsubcontracts.com.au/contact.html
+
+## Registration
+Registration is an expression of interest. Applications may be reviewed against service capability, experience, location, availability, compliance and specific client/site requirements. No work is promised by submitting a form.
+
+## Content
+The website includes service-category information, industry information, contractor requirements, registration guidance, FAQs and practical resources for cleaning businesses.

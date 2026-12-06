@@ -1,0 +1,21 @@
+WEB3FORMS CONNECTION — CLEANING SUBCONTRACTS
+
+The website registration and contact forms are connected to Web3Forms using the access key created by the site owner.
+
+Forms:
+- register.html: Subcontractor Registration
+- contact.html: General Enquiry
+
+Both forms post to https://api.web3forms.com/submit. The site uses a small JavaScript handler to submit the form, show success/error feedback without leaving the website, and preserve multi-select answers.
+
+IMPORTANT BEFORE GOING LIVE:
+1. In the Web3Forms dashboard, confirm the verified recipient email is the intended business inbox.
+2. Confirm the form/domain settings allow submissions from the GitHub Pages website URL: hirenprajapati84.github.io (and later cleaningsubcontracts.com.au when deployed).
+3. Deploy the website files to GitHub Pages.
+4. Submit a test registration and a test general enquiry from the live website.
+5. Confirm each arrives in the intended inbox and that multi-select answers are readable.
+6. Check spam/junk folders and configure any available allowed-domain / spam-protection settings in Web3Forms.
+
+The form will only deliver submissions if the access key is active and the recipient email is verified in the Web3Forms account. A successful browser response should be confirmed with real test submissions after deployment.
+
+Privacy note: The website privacy policy should accurately disclose that form submissions are processed by Web3Forms and delivered to the business email account. Review the policy before launch.

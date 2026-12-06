@@ -250,3 +250,9 @@ img,video,iframe{max-width:100%}
     font-size:26px !important;
   }
 }
+
+/* V15 external-form honeypot */
+.form-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important;}
+
+/* Web3Forms response and accessible submission states */
+.form-response{margin:0 0 18px;padding:15px 17px;border-radius:10px;font-size:14px;line-height:1.55;font-weight:700}.form-response.success{background:#edf8e5;border:1px solid #cce8b7;color:#31551c}.form-response.error{background:#fff0ef;border:1px solid #f2c5c1;color:#8d2d26}.web3form button:disabled{opacity:.7;cursor:wait}

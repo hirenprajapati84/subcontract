@@ -1,0 +1,25 @@
+CLEANING SUBCONTRACTS — V15 AUDIT & REBUILD
+Design: Preserves the approved V14 visual design and fixed header system.
+
+Implemented:
+- Confirmed custom-domain canonical URLs use https://cleaningsubcontracts.com.au; homepage canonical is the domain root.
+- Regenerated XML sitemap from all 41 HTML pages.
+- robots.txt points to the custom-domain sitemap.
+- Standardised Open Graph and Twitter metadata on every HTML page.
+- Ensured JSON-LD WebPage/Website publisher context exists on all pages; retained existing service/article/page structured data where present.
+- Corrected malformed service-area wording and removed 120 km/radius/Mittagong-origin claims from page copy.
+- Location pages now state that locations are areas of interest only and that coverage and opportunity availability are confirmed individually.
+- Added lazy loading/async decoding to content images and eager priority for the first homepage image.
+- Replaced the inactive Formspree placeholders with Web3Forms submission for subcontractor registration and general enquiries. Added a honeypot, separate subject/form labels, multi-select value preservation, and on-page success/error feedback.
+- Added Web3Forms activation and live-testing instructions.
+
+Validation:
+- 41 HTML pages inspected.
+- All pages have a title, exactly one H1, meta description, canonical URL, viewport, Open Graph title and JSON-LD.
+- No missing image alt text detected.
+- No broken local links or asset references detected.
+- Sitemap regenerated for 41 pages.
+
+IMPORTANT RELEASE CHECK:
+The Web3Forms access key has been added to the client-side forms. Confirm the intended recipient email is verified in the Web3Forms dashboard, permit the GitHub Pages domain, deploy, and submit live test forms. Delivery is not confirmed until both test submissions arrive in the intended inbox.
+The live custom-domain DNS, SSL, search indexing, remote image rendering, and deployed-browser appearance could not be verified from this build environment.
